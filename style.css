@@ -1,0 +1,52 @@
+body {
+  background-color: black;
+  color: white;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+form {
+  display: flex;
+  gap: 10px;
+  align-items: flex-end;
+  margin-bottom: 10px; /* reduced */
+  flex-wrap: wrap;
+}
+
+form label {
+  margin-bottom: 4px;
+  font-size: 14px;
+}
+
+form input {
+  padding: 6px;
+  border: 1px solid white;
+  background-color: black;
+  color: white;
+  width: 150px;
+}
+
+button {
+  padding: 8px 12px;
+  background-color: white;
+  color: black;
+  border: none;
+  cursor: pointer;
+}
+
+#success_message,
+#error_message {
+  font-size: 14px;
+  margin-top: 4px;
+}
+#error_message{
+    color: red;
+}
+#success_message{
+    color: green
+}
+.input-group {
+  display: flex;
+  flex-direction: column;
+  margin-right: 10px;
+}
